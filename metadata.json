@@ -1,0 +1,6 @@
+{
+  "name": "Thando's Cake City",
+  "description": "Bespoke celebration cakes, seasonal patisserie pricing, curated cake gallery, online custom ordering, and studio updates from Thando's Cake City.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
